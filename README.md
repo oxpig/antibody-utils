@@ -9,7 +9,7 @@
 [![Downloads](https://static.pepy.tech/badge/antibody-utils/month)](https://pepy.tech/projects/antibody-utils)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23242278.svg)](https://doi.org/10.5281/zenodo.23242278)
-[![Licence: BSD-3-Clause](https://img.shields.io/badge/licence-BSD--3--Clause-blue)](LICENCE)
+[![Licence: BSD-3-Clause AND CC-BY-4.0](https://img.shields.io/badge/licence-BSD--3--Clause%20AND%20CC--BY--4.0-blue)](#licence)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
 
@@ -88,4 +88,8 @@ environment, run the tests and propose changes.
 
 ## Licence
 
-BSD 3-Clause; see [LICENCE](LICENCE).
+The code is released under the BSD 3-Clause licence; see [LICENCE](LICENCE).
+The ABangle reference data in `src/antibody_utils/data/abangle.toml` are
+adapted from [ABangle reference data](https://doi.org/10.5281/zenodo.24718714),
+copyright University of Oxford, under the Creative Commons Attribution 4.0
+International licence; see [LICENCES/CC-BY-4.0.txt](LICENCES/CC-BY-4.0.txt).

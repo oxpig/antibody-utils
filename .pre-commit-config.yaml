@@ -22,12 +22,12 @@ repos:
       - id: check-merge-conflict
       - id: debug-statements
       - id: end-of-file-fixer
-        exclude: "^tests/data/legacy/.*"
+        exclude: "^(tests/data/legacy/|LICENCES/).*"
       - id: trailing-whitespace
-        exclude: "^tests/data/legacy/.*"
+        exclude: "^(tests/data/legacy/|LICENCES/).*"
         args: [ --markdown-linebreak-ext=md ]
       - id: mixed-line-ending
-        exclude: "^tests/data/legacy/.*"
+        exclude: "^(tests/data/legacy/|LICENCES/).*"
         args: [ --fix=lf ]
       # Ruff's EXE rules cover Python executables, so exclude them here.
       - id: check-executables-have-shebangs

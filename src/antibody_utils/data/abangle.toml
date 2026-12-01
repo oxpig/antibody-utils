@@ -8,10 +8,15 @@
 # coordinate frame is fixed by superposing a consensus domain on to the CA atoms
 # of a "core set" of framework positions, which vary least in structure.
 #
-# The values come from ABangle's data files (consensus_H.pdb, consensus_L.pdb,
-# pcH.txt, pcL.txt, Hcoresetfw.txt and Lcoresetfw.txt).  These files are
-# identical in OPIG's ABangle repository (oxpig/abangle), which is released
-# under the BSD 3-Clause licence, copyright (c) 2023, Oxford University.
+# The values are adapted from "ABangle reference data" (version 1.0), by James
+# Dunbar et al., Oxford Protein Informatics Group, copyright University of
+# Oxford, https://doi.org/10.5281/zenodo.24718714, which is licensed under the
+# Creative Commons Attribution 4.0 International licence (CC BY 4.0; see
+# LICENCES/CC-BY-4.0.txt, distributed with antibody-utils, or
+# https://creativecommons.org/licenses/by/4.0/).  They were transcribed from its
+# files consensus_H.pdb, consensus_L.pdb, pcH.txt, pcL.txt, Hcoresetfw.txt and
+# Lcoresetfw.txt, and each position's IMGT equivalent was added.  The
+# separation coefficients come from ABangle's code.
 #
 # Positions are those of the original definition, in Chothia numbering, with
 # their IMGT equivalents.  Coordinates are in angstroms.
