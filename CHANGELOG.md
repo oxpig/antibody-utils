@@ -7,6 +7,8 @@ releases may change the API.
 
 ## Unreleased
 
+## 0.1.3 (2026-12-01)
+
 ### Changed
 
 - The ABangle reference data in `abangle.toml` now cite their published
