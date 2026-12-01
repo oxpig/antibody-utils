@@ -7,6 +7,14 @@ releases may change the API.
 
 ## Unreleased
 
+### Changed
+
+- The ABangle reference data in `abangle.toml` now cite their published
+  source, [ABangle reference data](https://doi.org/10.5281/zenodo.24718714) on
+  Zenodo, under CC BY 4.0, rather than a private repository.  The package's
+  licence is now `BSD-3-Clause AND CC-BY-4.0`, and it ships the CC BY 4.0
+  licence text.  The values are unchanged.
+
 ## 0.1.2 (2026-11-09)
 
 ### Added
