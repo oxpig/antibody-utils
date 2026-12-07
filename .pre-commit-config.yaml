@@ -47,7 +47,7 @@ repos:
       - id: validate-pyproject
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.10
+    rev: 0.13.13
     hooks:
       - id: uv-lock
 
@@ -62,7 +62,7 @@ repos:
         name: Format with Ruff
 
   - repo: https://github.com/crate-ci/typos
-    rev: v1.52.2
+    rev: v1.53.0
     hooks:
       - id: typos
         # Report rather than fix: its corrections of domain terms are often wrong.
